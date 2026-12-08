@@ -698,3 +698,72 @@ textarea {
   }
 
 }
+
+/* =================================
+   MOBILE NAVIGATION MENU
+================================= */
+
+/* Default desktop view */
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: 1px solid #ffffff66;
+    color: white;
+    border-radius: 8px;
+    padding: 7px 11px;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+/* Tablet and mobile view */
+@media (max-width: 850px) {
+
+    .header-inner {
+        flex-wrap: wrap;
+        padding: 12px 0;
+    }
+
+    .nav-area {
+        width: 100%;
+        flex: 0 0 100%;
+        align-items: flex-end;
+        gap: 12px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .main-nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        padding-bottom: 10px;
+    }
+
+    /* Show navigation when button is clicked */
+    .main-nav.open {
+        display: flex;
+    }
+
+    .main-nav a {
+        display: block;
+        padding: 10px;
+    }
+}
+
+/* Small mobile screen */
+@media (max-width: 560px) {
+
+    .header-clock {
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 3px;
+    }
+
+    .menu-toggle {
+        font-size: 1.2rem;
+        padding: 7px 11px;
+    }
+
+}
